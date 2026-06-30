@@ -1,0 +1,3 @@
+django
+django-mongodb-backend
+django_gridfs_storage
